@@ -6,18 +6,18 @@ export abstract class Refresco {
     private _sabor!: string;
 
     constructor(id: number, base: string, gosto: string, sabor: string) {
-            this._id = id;
-            this._base = base;
-            this._gosto = gosto;
-            this._sabor = sabor;
-        }
-
-    public get id() { 
-        return this._id; 
+        this._id = id;
+        this._base = base;
+        this._gosto = gosto;
+        this._sabor = sabor;
     }
 
-    public set id(valor: number) { 
-        this._id = valor; 
+    public get id() {
+        return this._id;
+    }
+
+    public set id(valor: number) {
+        this._id = valor;
     }
 
     public get base() {
@@ -46,11 +46,11 @@ export abstract class Refresco {
 
     public visualizar(): void {
         console.log("\n\n**********************************");
-        console.log("      COMPOSIÇÃO DO REFRESCO      ");
+        console.log("      Refresco Montado      ");
         console.log("                                  ");
-        console.log(`É de ${this._base},`               );
-        console.log(`Parece de ${this._gosto},`         );
-        console.log(`e tem gosto de: ${this._sabor}.`    );
+        console.log(`É de ${this._base},`);
+        console.log(`Parece de ${this._gosto},`);
+        console.log(`e tem gosto de: ${this._sabor}.`);
         console.log("**********************************\n\n");
     }
 }
